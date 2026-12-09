@@ -2,7 +2,7 @@
 
 API REST em Spring Boot que controla o empréstimo de equipamentos (notebooks, monitores, headsets) para pessoas colaboradoras.
 
-**API no Render:** https://SEU-PROJETO.onrender.com/equipamentos
+API no Render: https://projeto2-emprestimos.onrender.com/equipamentos
 
 ## Como rodar
 
