@@ -1,23 +1,5 @@
 # Sistema de Empréstimo de Equipamentos
 
-API REST em Spring Boot que controla o empréstimo de equipamentos (notebooks, monitores, headsets) para pessoas colaboradoras.
-
-API no Render: https://projeto2-emprestimos.onrender.com/equipamentos
-
-## Como rodar
-
-Pré-requisitos: Java 21 e Maven (ou só o IntelliJ, que já traz o Maven).
-
-```bash
-mvn spring-boot:run
-```
-
-Ou, no IntelliJ: abrir a pasta do projeto e rodar `EmprestimosApplication`.
-
-A API sobe em `http://localhost:8080`. O console do H2 fica em `http://localhost:8080/h2-console` (JDBC URL: `jdbc:h2:mem:emprestimos`, usuário `sa`, sem senha).
-
-Para rodar os testes: `mvn test`, ou botão direito em `src/test/java` → Run 'All Tests'.
-
 ## Rotas
 
 ### Equipamentos
